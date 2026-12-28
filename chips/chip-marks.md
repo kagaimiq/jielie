@@ -106,4 +106,5 @@ In some cases, some parts of the serial number may be omitted to fit into tiny p
 | AS21BP03721-55F4        | AC6955F      | year 2021, 4 Mbit flash        |        |
 | **AC20BP05193-65A4**    | AC6965A      | year 2020, 4 Mbit flash        | myself |
 | AS21BP0B847-65A4        | AC6965A      | year 2021, 4 Mbit flash        |        |
+| AC21BP0D079-65E4        | AC6965E      | year 2021, 4 Mbit flash        | [Zebronics ZEB-COUNTY 2](../devices/hf-9100-65e-fm-v1/index.md) |
 | BP15698TKE JL6976M4     | JL6976M      |                                | [Julian Ilett](https://youtu.be/Ww3OU6scz1A?t=148) |
